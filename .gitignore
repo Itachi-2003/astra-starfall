@@ -1,0 +1,9 @@
+# Intentional allow-list for this single-theme repository.
+*
+!.gitignore
+!LICENSE
+!README.md
+!Starfall.cs
+!Starfall.iss
+!Starfall.jpg
+!build.ps1
